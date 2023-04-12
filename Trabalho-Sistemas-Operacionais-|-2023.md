@@ -35,6 +35,9 @@ O Framework de Aplicação é projetado para facilitar o desenvolvimento de apli
 As aplicações são desenvolvidas por terceiros, incluindo empresas, desenvolvedores independentes e organizações governamentais, e são distribuídas através da Google Play Store ou outras lojas de aplicativos. As aplicações podem ser gratuitas ou pagas, e muitas delas oferecem recursos adicionais através de compras dentro do aplicativo.
 
 
+## Introdução as Threads
+
+
 
 
 
